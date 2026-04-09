@@ -1,0 +1,13 @@
+flask
+numpy<2.0.0
+opencv-python==4.10.0.84
+opencv-contrib-python==4.10.0.84
+mediapipe
+gTTS
+playsound==1.2.2
+pyaudio
+Flask-SocketIO
+Flask-CORS
+fpdf
+openai
+eventlet
